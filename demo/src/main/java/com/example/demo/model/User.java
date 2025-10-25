@@ -3,11 +3,13 @@ package com.example.demo.model;
 public class User {
     private int id;
     private String name;
+    private String lastName;
 
     // Constructor
-    public User(int id, String name) {
+    public User(int id, String name, String lastName) {
         this.id = id;
         this.name = name;
+        this.lastName = lastName;
     }
 
     // Getters & Setters (needed for JSON serialization)
@@ -25,5 +27,13 @@ public class User {
 
     public void setName(String name) {
         this.name = name;
+    }
+
+    public String getLastName() {
+        return lastName;
+    }
+
+    public void setLastName(String name) {
+        this.lastName = lastName;
     }
 }
